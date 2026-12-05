@@ -77,7 +77,7 @@ ServerEvents.recipes(event =>
                 event.shapeless(Item.of(plankItem), [
                 `${wood.mod}:${wood.type}_slab`,
                 `${wood.mod}:${wood.type}_slab`
-                ]).id(`forge_frontier:${wood.type}_slabs_to_plank`);
+                ]).id(`forge_frontier:shapeless/${wood.type}_slabs_to_plank`);
 
             });
 

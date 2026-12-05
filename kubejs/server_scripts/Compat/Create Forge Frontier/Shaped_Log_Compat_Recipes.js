@@ -1,5 +1,16 @@
 ServerEvents.recipes(event => 
 	{
+		// Recipe ID helper - uses forge_frontier:shaped/<item>, adding _from_<input> when an item already has a recipe in this file
+			const usedIds = [];
+			const shapedId = (name, input) => {
+				let id = name;
+				if (usedIds.includes(id)) {
+					id = `${name}_from_${input.split(':')[1]}`;
+				}
+				usedIds.push(id);
+				return `forge_frontier:shaped/${id}`;
+			};
+
 		// Log to Sophisticated Chest Recipes
 			const chestTypes = [
 				[{ item: 'sophisticatedstorage:chest', nbt: { woodType: "oak" } }, 'minecraft:oak_log'],
@@ -27,9 +38,9 @@ ServerEvents.recipes(event =>
 					],
 					{
 						A: chestType[1],
-						B: 'minecraft:redstone_torch'
+						B: 'minecraft:lever'
 					}
-				);
+				).id(shapedId(`sophisticated_${chestType[0].nbt.woodType}_chest`, chestType[1]));
 			});
 
 		// Log to Sophisticated Barrel Recipes
@@ -60,9 +71,9 @@ ServerEvents.recipes(event =>
 					{
 						A: barrelType[1],
 						B: '#minecraft:wooden_slabs',
-						C: 'minecraft:redstone_torch'
+						C: 'minecraft:lever'
 					}
-				);
+				).id(shapedId(`sophisticated_${barrelType[0].nbt.woodType}_barrel`, barrelType[1]));
 			});
 
 
@@ -77,7 +88,7 @@ ServerEvents.recipes(event =>
 						A: '#minecraft:logs',
 						B: '#minecraft:wooden_slabs'
 					}
-				);
+				).id(shapedId('barrel', 'minecraft:logs'));
 
 			// Alternate Trapdoor Recipes
 				var trapdoor_types = [
@@ -135,7 +146,7 @@ ServerEvents.recipes(event =>
 						{
 							A: trapdoor_type[1]
 						}
-					)
+					).id(shapedId(trapdoor_type[0].split(':')[1], trapdoor_type[1]))
 				});
 
 			// Alternate Slab Recipes
@@ -194,7 +205,7 @@ ServerEvents.recipes(event =>
 						{
 							A: slab_type[1]
 						}
-					)
+					).id(shapedId(slab_type[0].split(':')[1], slab_type[1]))
 				});
 
 			// Alternate Door Recipes
@@ -254,7 +265,7 @@ ServerEvents.recipes(event =>
 						{
 							A: door_type[1]
 						}
-					)
+					).id(shapedId(door_type[0].split(':')[1], door_type[1]))
 				});
 
 			// Alternate Stair Recipes
@@ -315,7 +326,7 @@ ServerEvents.recipes(event =>
 						{
 							A: stairs_type[1]
 						}
-					)
+					).id(shapedId(stairs_type[0].split(':')[1], stairs_type[1]))
 				});
 	}
 );
