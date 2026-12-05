@@ -88,7 +88,7 @@ ServerEvents.recipes(function (event) {
             { fluid: "createmetallurgy:molten_slag", amount: 30 }
         ]);
         meltingRecipe("forge_frontier:melting/" + material.name + "_ingot_to_molten", items.ingot, 90, material.fluid, 40);
-        meltingRecipe("forge_frontier:melting/" + material.name + "_nugget_to_molten", items.nugget, 20, material.fluid, 4);
+        meltingRecipe("forge_frontier:melting/" + material.name + "_nugget_to_molten", items.nugget, 10, material.fluid, 4);
         meltingRecipe("forge_frontier:melting/" + material.name + "_rod_to_molten", items.rod, 45, material.fluid);
         meltingRecipe("forge_frontier:melting/" + material.name + "_sheet_to_molten", items.sheet, 90, material.fluid, 40);
         meltingRecipe("forge_frontier:melting/" + material.name + "_wire_to_molten", items.wire, 45, material.fluid);
