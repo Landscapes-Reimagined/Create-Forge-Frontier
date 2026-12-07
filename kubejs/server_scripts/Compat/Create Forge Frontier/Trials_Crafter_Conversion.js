@@ -1,10 +1,3 @@
-// Trials Crafter -> Quark Crafter (server half)
-// Converts trials:crafter into quark:crafter:
-// - Placed blocks: in every chunk as it loads (queued by startup_scripts/Trials_Crafter_Conversion.js),
-//   and instantly when a player right-clicks one
-// - Items: in player inventories (on login and whenever the inventory changes) and in any container a player opens
-// Items inside a converted crafter are moved into the new crafter; anything that does not fit is dropped.
-
 const TRIALS_CRAFTER_ID = 'trials:crafter'
 const QUARK_CRAFTER_ID = 'quark:crafter'
 const CRAFTER_CHUNKS_PER_TICK = 16
