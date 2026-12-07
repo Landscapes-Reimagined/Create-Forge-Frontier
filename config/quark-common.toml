@@ -53,7 +53,7 @@
 [automation]
 	"Chains Connect Blocks" = true
 	Chute = false
-	Crafter = false
+	Crafter = true
 	"Dispensers Place Blocks" = true
 	"Ender Watcher" = true
 	"Feeding Trough" = false

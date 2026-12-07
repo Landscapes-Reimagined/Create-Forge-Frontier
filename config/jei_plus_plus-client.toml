@@ -1,0 +1,81 @@
+#Prefer a recipe bookmark when bookmarking a recipe output. When disabled, bookmark the output ingredient.
+preferRecipeBookmarkOnOutput = true
+#Hide JEI's native add-to-bookmark button in recipe layouts.
+hideRecipeBookmarkButton = false
+#Show a creative-mode item tab bar above JEI's ingredient list.
+creativeTabBarEnabled = false
+#Show the current page number on the creative-mode item tab bar.
+creativeTabPageNumberEnabled = true
+#Creative-tab ids pinned to the front of the tab order. Right-click a tab in the selector to change this list.
+pinnedCreativeTabs = []
+#Open JEI++'s ingredient directory when clicking a recipe slot with multiple output items.
+recipeIngredientDirectoryEnabled = true
+#Collapse related item variants in JEI's ingredient list. Click a group to expand it.
+stackGroupingEnabled = false
+#Add recipe-tree and crafting-assistant buttons to JEI recipe layouts.
+recipeTreeEnabled = true
+#Recipe type ids excluded from the recipe tree, for example ["minecraft:blasting"].
+disabledRecipeTypes = []
+#Allow Ctrl-left-click in the recipe-tree bookmarks to automatically craft missing intermediate steps.
+automaticCraftingEnabled = true
+#Collapse different NBT/component variants of the same item, such as potions and enchanted books.
+nbtGroupingEnabled = false
+#Enable JSON-defined item tag groups in config/jei_plus_plus/stack_groups.
+tagGroupingEnabled = false
+#Enable custom JSON stack groups in config/jei_plus_plus/stack_groups.
+jsonGroupingEnabled = false
+#Mix matching default groups from different mod namespaces. JSON groups are always explicit.
+mixNamespaceGroups = false
+#Key held while left-clicking AE2's Encode button to skip patterns already in the network. Use a Minecraft key id or none.
+ae2BatchEncodeMissingKey = "key.keyboard.left.shift"
+#Key held while left-clicking AE2's Encode button to encode all patterns. Use a Minecraft key id or none.
+ae2BatchEncodeAllKey = "key.keyboard.left.control"
+
+#Each built-in suffix group can be disabled independently.
+[defaultGroups]
+	wool = false
+	carpet = false
+	concrete = false
+	concrete_powder = false
+	terracotta = false
+	glazed_terracotta = false
+	stained_glass = false
+	stained_glass_pane = false
+	candle = false
+	bed = false
+	banner = false
+	shulker_box = false
+	planks = false
+	stripped_logs = false
+	logs = false
+	stripped_wood = false
+	wood = false
+	slab = false
+	stairs = false
+	wall = false
+	fence_gate = false
+	fence = false
+	door = false
+	trapdoor = false
+	button = false
+	pressure_plate = false
+	glass = false
+	pane = false
+	ore = false
+	raw_material = false
+	ingot = false
+	nugget = false
+	sword = false
+	pickaxe = false
+	axe = false
+	shovel = false
+	hoe = false
+	boat = false
+	sapling = false
+	seed = false
+	flower = false
+	leaves = false
+	rail = false
+	hanging_sign = false
+	sign = false
+

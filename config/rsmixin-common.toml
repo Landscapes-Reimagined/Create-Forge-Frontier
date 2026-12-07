@@ -287,4 +287,18 @@
 	#is not interrupted.
 	#Client-side only. Turn off for plain single-line messages.
 	enableRebornstorageBuildHints = true
+	#Fixes the grid's 'Last modified' sorting and tooltip (RS bug #3288).
+	#Vanilla RS only records a time when a player inserts or extracts through a grid, so items moved
+	#by importers, interfaces, external storage or autocrafting never get one and sink to the bottom.
+	#With this on, every insert or extract records the time (keeping the last player's name).
+	enableLastModifiedTrackerFix = true
+	#Fixes items in the grid that cannot be taken out while an External Storage faces certain blocks
+	#(RS bug #2568).
+	#RS reconnects the External Storage and rebuilds the network's whole item and fluid list whenever
+	#the block it faces sends a neighbor update, and some blocks (DimStorage chests, for one) send one
+	#every second. Each rebuild gives every item a new id, so clicks in an open grid point at ids that
+	#no longer exist and do nothing.
+	#With this on, the storage is only reconnected when the block it faces, or the inventory or tank it
+	#exposes, actually changed.
+	enableExternalStorageRefreshFilter = true
 
