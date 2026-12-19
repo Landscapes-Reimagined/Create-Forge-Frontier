@@ -8,9 +8,9 @@ This server pack is intended for **Forge Frontier v3.1.6**.
 
 #### **⚠️ Using Create Fluid?**
 
-Create Fluid has been replaced by **Create: FluidLogistic**. When chunks load, Create Fluid blocks are automatically converted to their Create: FluidLogistic equivalents, and Create Fluid items are converted in player inventories and in any container a player opens. Players are notified in chat, and each conversion is recorded in the server log.
+Create Fluid has been replaced by **Create: FluidLogistic**. Create Fluid items are automatically converted to their Create: FluidLogistic equivalents in player inventories and in any container a player opens. Players are notified in chat, and each conversion is recorded in the server log.
 
-Stored fluids and block settings are not carried over, so **any factory setups that used Create Fluid should be checked and may need to be reconfigured.** Please make a backup of your world before updating.
+**Placed Create Fluid blocks are not changed**, so existing factory setups keep working after the update. Create Fluid remains installed for now, but it will be removed in a future update, so players should replace their placed Create Fluid blocks with Create: FluidLogistic before then. Please make a backup of your world before updating.
 
 #### **⚠️ Updating from before v3.0.0?**
 
@@ -29,7 +29,7 @@ These documents cover the major systems and progression changes introduced in Ve
 
 Forge Frontier **v3.1.6** is a maintenance, compatibility, and bug-fix update that continues refining the technical foundation of the modpack throughout the Version **3.1.x** release cycle.
 
-This release replaces **Create Fluid** with **Create: FluidLogistic** and patches a Crafter duplication exploit by replacing the **Trials Crafter** with **Quark's Crafter**. Both changes include automatic conversion scripts, so placed blocks and items in existing worlds carry over without manual intervention.
+This release replaces **Create Fluid** with **Create: FluidLogistic** and patches a Crafter duplication exploit by replacing the **Trials Crafter** with **Quark's Crafter**. Create Fluid items are converted automatically while placed Create Fluid blocks are left in place to keep factory setups working, and existing Trials Crafters are converted automatically in the world and in inventories.
 
 Additional changes include a large round of mod updates, new Sophisticated Storage Tank recipes, several recipe fixes, rebuilt Rocket Casing and Rocket textures, and a cleanup of configuration files left behind by previously removed mods.
 
@@ -41,7 +41,7 @@ No major progression or world generation changes are introduced in this release,
 
 - Complete server files for **Forge Frontier v3.1.6**
 - Replacement of Create Fluid with Create: FluidLogistic
-- Automatic Create Fluid block and item conversion with player and server log notices
+- Automatic Create Fluid item conversion with player and server log notices, leaving placed blocks unchanged
 - Crafter duplication fix with automatic Trials Crafter to Quark Crafter conversion
 - New Sophisticated Storage Tanks with Create-themed recipes
 - Recipe fixes for Books, Coal Pieces, Foundry Nugget melting, and Log QoL recipes
@@ -56,7 +56,7 @@ No major progression or world generation changes are introduced in this release,
 
 Version **3.1.6** focuses on fixing issues found during continued testing while keeping existing worlds intact.
 
-- **Create Fluid** has been replaced with **Create: FluidLogistic**, with automatic conversion of placed blocks and items. Create Fluid remains installed for this release only to allow the conversion and will be removed in a future update.
+- **Create Fluid** has been replaced with **Create: FluidLogistic**, with automatic conversion of items. Placed Create Fluid blocks keep working, and Create Fluid will be removed in a future update.
 - The **Trials Crafter** has been replaced with **Quark's Crafter** to patch a duplication exploit, with existing Crafters and their contents converted automatically.
 - **Sophisticated Storage** has been updated, adding Tanks crafted with Andesite Alloy, Brass, Bronze, and Mithril.
 - The stackable Book recipe, Coal Piece compacting, Foundry Nugget melting, and Log QoL recipes have been fixed.
@@ -84,9 +84,9 @@ For the complete details of Version 3.1.6, see:
 
 Version **3.1.6** continues the server maintenance work of previous releases with a focus on fixing exploits, replacing unsupported content, and keeping existing worlds intact.
 
-The Create Fluid and Trials Crafter conversions run automatically as chunks load, spreading the work across server ticks to avoid load spikes. Every conversion is recorded in the server log, giving administrators a clear record of what was changed and where.
+The Trials Crafter conversion runs automatically as chunks load, spreading the work across server ticks to avoid load spikes. The Create Fluid conversion only affects items, so factories built with Create Fluid keep running without interruption. Every conversion is recorded in the server log, giving administrators a clear record of what was changed and where.
 
-Server administrators updating an existing Version **3.0.0 or later** world can continue using their current world without a reset. Keep the server running with players online for a while after updating so the conversions can reach the areas players visit, and remind players who used Create Fluid to check their factories.
+Server administrators updating an existing Version **3.0.0 or later** world can continue using their current world without a reset. Remind players who use Create Fluid in their factories to replace those blocks with Create: FluidLogistic before Create Fluid is removed in a future update.
 
 No major world generation or progression changes are included in this release.
 
@@ -100,7 +100,7 @@ If you have questions about server installation, configuration, progression, or 
 
 ---
 
-> **Forge Frontier v3.1.6** continues refining *The Final Frontier* through exploit fixes, seamless content replacement, recipe fixes, and compatibility updates while preserving the progression and multiplayer experience established throughout Version **3.0.0 and later**.
+> **Forge Frontier v3.1.6** continues refining *The Final Frontier* through exploit fixes, factory-safe content replacement, recipe fixes, and compatibility updates while preserving the progression and multiplayer experience established throughout Version **3.0.0 and later**.
 
 ---
 
