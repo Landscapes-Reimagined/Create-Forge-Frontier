@@ -11,6 +11,9 @@
 		"toggle.day": true,
 		"toggle.night": true
 	},
+	"createultimine": {
+		"config": true
+	},
 	"ftbessentials": {
 		"trash_can": true
 	},

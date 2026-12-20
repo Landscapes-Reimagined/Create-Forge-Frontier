@@ -1,0 +1,17 @@
+{
+  "resolutions": {
+    "ad_astra_rocketed:tier_7_rocket": "create:mechanical_crafting|forge_frontier:mechanical_crafting/forge_rocket",
+    "createcompression:compressed_experience_4x": "minecraft:crafting|createcompression:block/cc/experience/compress/4x",
+    "createmetallurgy:dirty_iron_dust": "create:crushing|createmetallurgy:milling/crushed_raw_iron",
+    "fluid:forge_frontier:molten_netherite_diamond": "createmetallurgy:alloying|forge_frontier:alloying/netherite_diamond",
+    "forge_frontier:compressed_adamantite_4x": "minecraft:crafting|forge_frontier:shaped/compressed_adamantite_4x",
+    "forge_frontier:compressed_calorite_4x": "minecraft:crafting|forge_frontier:shaped/compressed_calorite_4x",
+    "forge_frontier:compressed_desh_4x": "minecraft:crafting|forge_frontier:shaped/compressed_desh_4x",
+    "forge_frontier:compressed_etrium_4x": "minecraft:crafting|forge_frontier:shaped/compressed_etrium_4x",
+    "forge_frontier:compressed_luxite_4x": "minecraft:crafting|forge_frontier:shaped/compressed_luxite_4x",
+    "forge_frontier:compressed_ostrum_4x": "minecraft:crafting|forge_frontier:shaped/compressed_ostrum_4x",
+    "forge_frontier:compressed_scarlet_neodymium_4x": "minecraft:crafting|forge_frontier:shaped/compressed_scarlet_neodymium_4x",
+    "forge_frontier:compressed_tungsten_4x": "minecraft:crafting|forge_frontier:shaped/compressed_tungsten_4x"
+  },
+  "disabled": []
+}

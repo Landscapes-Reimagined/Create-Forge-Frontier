@@ -71,11 +71,8 @@
   "entangled": {
     "entangled_block_component": true
   },
-  "apokinetics": {
-    "apokinetic_table": true,
-    "kinetic_pylon": true,
-    "kinetic_pylon_player": true,
-    "machine_sockets": true
+  "fluidlogistics": {
+    "snow_golem_freezer_icon": true
   },
   "extrastorage": {
     "crafter": true,

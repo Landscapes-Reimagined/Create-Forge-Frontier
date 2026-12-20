@@ -3,4 +3,6 @@
 [Gameplay]
 	#Allow first-person view inside the tube. Default is false for better experience.
 	allowFPVInsideTheTube = false
+	#Show in-world suction particles, acceleration particles and splitter pulses.
+	tubeVisualEffects = true
 

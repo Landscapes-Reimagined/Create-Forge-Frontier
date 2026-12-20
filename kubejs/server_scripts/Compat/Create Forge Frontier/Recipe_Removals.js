@@ -1,5 +1,6 @@
 ServerEvents.recipes(event => 
 	{
+		event.remove({ id: 'trials:crafter'})
 		event.remove({ id: 'create_dd:copycat_block_from_ingots_zinc_stonecutting'})
 		event.remove({ id: 'create_dd:copycat_slab_from_ingots_zinc_stonecutting'})
 		event.remove({ id: 'create_oppenheimered/compacting/amber_from_honey'})

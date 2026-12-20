@@ -66,7 +66,7 @@ ServerEvents.recipes(event =>
                 ],
                 result: {
                     item: 'minecraft:book',
-                    count: 4
+                    count: 1
                 }
 
             }).id( 'forge_frontier:shapeless/stackable_book' )

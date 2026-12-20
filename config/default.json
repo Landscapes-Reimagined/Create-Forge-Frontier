@@ -32,8 +32,8 @@
   "requireShiftForRepair": false,
   "defaultCanEnter": true,
   "canEnter": {
-    "#immersive_aircraft:water_animals": false,
-    "minecraft:player": false
+    "minecraft:player": false,
+    "#immersive_aircraft:water_animals": false
   },
   "bombBayEntity": {
     "minecraft:egg": "minecraft:chicken"

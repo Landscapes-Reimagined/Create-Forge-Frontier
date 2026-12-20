@@ -18,5 +18,9 @@
   },
   "dontShowAll": [],
   "dontShow": [
+    "terralith:rubble_mountain",
+    "friendsandfoes:illusioner_shack",
+    "trials:trials_chambers",
+    "idas:wizard_tower"
   ]
 }

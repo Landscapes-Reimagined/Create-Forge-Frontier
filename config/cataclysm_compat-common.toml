@@ -1,0 +1,1096 @@
+
+#Cataclysm & Better Combat Compat Configuration
+#Each Cataclysm weapon can override vanilla/Forge attributes and Better Combat weapon behavior.
+[weapons]
+
+	#Settings for: The Incinerator (cataclysm:the_incinerator)
+	[weapons."cataclysm:the_incinerator"]
+		#Enable attribute overrides (true/false)
+		enabled = true
+		#Base attack damage. Set to 0.0 to keep the weapon's original damage.
+		#Range: -10000.0 ~ 10000.0
+		attack_damage = 14.0
+		#Attack speed (higher = faster). Set to 0.0 to keep the weapon's original attack speed.
+		#Range: -100.0 ~ 100.0
+		attack_speed = 1.4
+		#Attack range in blocks. Set to 0.0 to keep default.
+		#Range: -128.0 ~ 128.0
+		attack_range = 5.0
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 0.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 0.0
+		#Knockback resistance while held in main hand (0.0 = keep original, 1.0 = full immunity).
+		#Range: -1.0 ~ 1.0
+		knockback_resistance = 0.0
+		#Attack knockback while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		attack_knockback = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+		#Enable Better Combat overrides for this weapon? (true/false)
+		better_combat_enabled = true
+		#Force two-handed or one-handed grip: "default" (keep datapack value), "true" (two-handed, blocks off-hand), "false" (one-handed, allows shield/dual-wield).
+		two_handed = "default"
+		#Better Combat animation/hitbox preset.
+		#Values: "vanilla", "default", "sword", "claymore", "katana", "rapier", "dagger", "axe", "double_axe",
+		#"heavy_axe", "glaive", "spear", "halberd", "hammer", "mace", "scythe", "sickle", "fist",
+		#"claw", "trident", "twin_blade", "battlestaff", "staff", "wand", "lance", "cutlass",
+		#"soul_knife", "coral_blade", "anchor", "pickaxe", or a custom "namespace:preset" id.
+		weapon_type = "default"
+
+	#Settings for: Soul Render (cataclysm:soul_render)
+	[weapons."cataclysm:soul_render"]
+		#Enable attribute overrides (true/false)
+		enabled = true
+		#Base attack damage. Set to 0.0 to keep the weapon's original damage.
+		#Range: -10000.0 ~ 10000.0
+		attack_damage = 15.0
+		#Attack speed (higher = faster). Set to 0.0 to keep the weapon's original attack speed.
+		#Range: -100.0 ~ 100.0
+		attack_speed = 1.05
+		#Attack range in blocks. Set to 0.0 to keep default.
+		#Range: -128.0 ~ 128.0
+		attack_range = 5.0
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 0.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 0.0
+		#Knockback resistance while held in main hand (0.0 = keep original, 1.0 = full immunity).
+		#Range: -1.0 ~ 1.0
+		knockback_resistance = 0.0
+		#Attack knockback while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		attack_knockback = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+		#Enable Better Combat overrides for this weapon? (true/false)
+		better_combat_enabled = true
+		#Force two-handed or one-handed grip: "default" (keep datapack value), "true" (two-handed, blocks off-hand), "false" (one-handed, allows shield/dual-wield).
+		two_handed = "default"
+		#Better Combat animation/hitbox preset.
+		#Values: "vanilla", "default", "sword", "claymore", "katana", "rapier", "dagger", "axe", "double_axe",
+		#"heavy_axe", "glaive", "spear", "halberd", "hammer", "mace", "scythe", "sickle", "fist",
+		#"claw", "trident", "twin_blade", "battlestaff", "staff", "wand", "lance", "cutlass",
+		#"soul_knife", "coral_blade", "anchor", "pickaxe", or a custom "namespace:preset" id.
+		weapon_type = "halberd"
+
+	#Settings for: The Annihilator (cataclysm:the_annihilator)
+	[weapons."cataclysm:the_annihilator"]
+		#Enable attribute overrides (true/false)
+		enabled = true
+		#Base attack damage. Set to 0.0 to keep the weapon's original damage.
+		#Range: -10000.0 ~ 10000.0
+		attack_damage = 8.5
+		#Attack speed (higher = faster). Set to 0.0 to keep the weapon's original attack speed.
+		#Range: -100.0 ~ 100.0
+		attack_speed = 1.6
+		#Attack range in blocks. Set to 0.0 to keep default.
+		#Range: -128.0 ~ 128.0
+		attack_range = 0.0
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 0.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 0.0
+		#Knockback resistance while held in main hand (0.0 = keep original, 1.0 = full immunity).
+		#Range: -1.0 ~ 1.0
+		knockback_resistance = 0.0
+		#Attack knockback while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		attack_knockback = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+		#Enable Better Combat overrides for this weapon? (true/false)
+		better_combat_enabled = true
+		#Force two-handed or one-handed grip: "default" (keep datapack value), "true" (two-handed, blocks off-hand), "false" (one-handed, allows shield/dual-wield).
+		two_handed = "false"
+		#Better Combat animation/hitbox preset.
+		#Values: "vanilla", "default", "sword", "claymore", "katana", "rapier", "dagger", "axe", "double_axe",
+		#"heavy_axe", "glaive", "spear", "halberd", "hammer", "mace", "scythe", "sickle", "fist",
+		#"claw", "trident", "twin_blade", "battlestaff", "staff", "wand", "lance", "cutlass",
+		#"soul_knife", "coral_blade", "anchor", "pickaxe", or a custom "namespace:preset" id.
+		weapon_type = "glaive"
+
+	#Settings for: The Immolator (cataclysm:the_immolator)
+	[weapons."cataclysm:the_immolator"]
+		#Enable attribute overrides (true/false)
+		enabled = true
+		#Base attack damage. Set to 0.0 to keep the weapon's original damage.
+		#Range: -10000.0 ~ 10000.0
+		attack_damage = 8.5
+		#Attack speed (higher = faster). Set to 0.0 to keep the weapon's original attack speed.
+		#Range: -100.0 ~ 100.0
+		attack_speed = 1.6
+		#Attack range in blocks. Set to 0.0 to keep default.
+		#Range: -128.0 ~ 128.0
+		attack_range = 0.0
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 0.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 0.0
+		#Knockback resistance while held in main hand (0.0 = keep original, 1.0 = full immunity).
+		#Range: -1.0 ~ 1.0
+		knockback_resistance = 0.0
+		#Attack knockback while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		attack_knockback = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+		#Enable Better Combat overrides for this weapon? (true/false)
+		better_combat_enabled = true
+		#Force two-handed or one-handed grip: "default" (keep datapack value), "true" (two-handed, blocks off-hand), "false" (one-handed, allows shield/dual-wield).
+		two_handed = "false"
+		#Better Combat animation/hitbox preset.
+		#Values: "vanilla", "default", "sword", "claymore", "katana", "rapier", "dagger", "axe", "double_axe",
+		#"heavy_axe", "glaive", "spear", "halberd", "hammer", "mace", "scythe", "sickle", "fist",
+		#"claw", "trident", "twin_blade", "battlestaff", "staff", "wand", "lance", "cutlass",
+		#"soul_knife", "coral_blade", "anchor", "pickaxe", or a custom "namespace:preset" id.
+		weapon_type = "glaive"
+
+	#Settings for: Astrape (cataclysm:astrape)
+	[weapons."cataclysm:astrape"]
+		#Enable attribute overrides (true/false)
+		enabled = true
+		#Base attack damage. Set to 0.0 to keep the weapon's original damage.
+		#Range: -10000.0 ~ 10000.0
+		attack_damage = 10.5
+		#Attack speed (higher = faster). Set to 0.0 to keep the weapon's original attack speed.
+		#Range: -100.0 ~ 100.0
+		attack_speed = 1.4
+		#Attack range in blocks. Set to 0.0 to keep default.
+		#Range: -128.0 ~ 128.0
+		attack_range = 5.0
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 0.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 0.0
+		#Knockback resistance while held in main hand (0.0 = keep original, 1.0 = full immunity).
+		#Range: -1.0 ~ 1.0
+		knockback_resistance = 0.0
+		#Attack knockback while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		attack_knockback = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+		#Enable Better Combat overrides for this weapon? (true/false)
+		better_combat_enabled = true
+		#Force two-handed or one-handed grip: "default" (keep datapack value), "true" (two-handed, blocks off-hand), "false" (one-handed, allows shield/dual-wield).
+		two_handed = "default"
+		#Better Combat animation/hitbox preset.
+		#Values: "vanilla", "default", "sword", "claymore", "katana", "rapier", "dagger", "axe", "double_axe",
+		#"heavy_axe", "glaive", "spear", "halberd", "hammer", "mace", "scythe", "sickle", "fist",
+		#"claw", "trident", "twin_blade", "battlestaff", "staff", "wand", "lance", "cutlass",
+		#"soul_knife", "coral_blade", "anchor", "pickaxe", or a custom "namespace:preset" id.
+		weapon_type = "default"
+
+	#Settings for: Ceraunus (cataclysm:ceraunus)
+	[weapons."cataclysm:ceraunus"]
+		#Enable attribute overrides (true/false)
+		enabled = true
+		#Base attack damage. Set to 0.0 to keep the weapon's original damage.
+		#Range: -10000.0 ~ 10000.0
+		attack_damage = 16.0
+		#Attack speed (higher = faster). Set to 0.0 to keep the weapon's original attack speed.
+		#Range: -100.0 ~ 100.0
+		attack_speed = 0.7
+		#Attack range in blocks. Set to 0.0 to keep default.
+		#Range: -128.0 ~ 128.0
+		attack_range = 4.0
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 0.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 0.0
+		#Knockback resistance while held in main hand (0.0 = keep original, 1.0 = full immunity).
+		#Range: -1.0 ~ 1.0
+		knockback_resistance = 0.0
+		#Attack knockback while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		attack_knockback = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+		#Enable Better Combat overrides for this weapon? (true/false)
+		better_combat_enabled = true
+		#Force two-handed or one-handed grip: "default" (keep datapack value), "true" (two-handed, blocks off-hand), "false" (one-handed, allows shield/dual-wield).
+		two_handed = "default"
+		#Better Combat animation/hitbox preset.
+		#Values: "vanilla", "default", "sword", "claymore", "katana", "rapier", "dagger", "axe", "double_axe",
+		#"heavy_axe", "glaive", "spear", "halberd", "hammer", "mace", "scythe", "sickle", "fist",
+		#"claw", "trident", "twin_blade", "battlestaff", "staff", "wand", "lance", "cutlass",
+		#"soul_knife", "coral_blade", "anchor", "pickaxe", or a custom "namespace:preset" id.
+		weapon_type = "default"
+
+	#Settings for: Brontes (cataclysm:brontes)
+	[weapons."cataclysm:brontes"]
+		#Enable attribute overrides (true/false)
+		enabled = true
+		#Base attack damage. Set to 0.0 to keep the weapon's original damage.
+		#Range: -10000.0 ~ 10000.0
+		attack_damage = 13.0
+		#Attack speed (higher = faster). Set to 0.0 to keep the weapon's original attack speed.
+		#Range: -100.0 ~ 100.0
+		attack_speed = 1.0
+		#Attack range in blocks. Set to 0.0 to keep default.
+		#Range: -128.0 ~ 128.0
+		attack_range = 0.0
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 0.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 0.0
+		#Knockback resistance while held in main hand (0.0 = keep original, 1.0 = full immunity).
+		#Range: -1.0 ~ 1.0
+		knockback_resistance = 0.0
+		#Attack knockback while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		attack_knockback = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+		#Enable Better Combat overrides for this weapon? (true/false)
+		better_combat_enabled = true
+		#Force two-handed or one-handed grip: "default" (keep datapack value), "true" (two-handed, blocks off-hand), "false" (one-handed, allows shield/dual-wield).
+		two_handed = "true"
+		#Better Combat animation/hitbox preset.
+		#Values: "vanilla", "default", "sword", "claymore", "katana", "rapier", "dagger", "axe", "double_axe",
+		#"heavy_axe", "glaive", "spear", "halberd", "hammer", "mace", "scythe", "sickle", "fist",
+		#"claw", "trident", "twin_blade", "battlestaff", "staff", "wand", "lance", "cutlass",
+		#"soul_knife", "coral_blade", "anchor", "pickaxe", or a custom "namespace:preset" id.
+		weapon_type = "hammer"
+
+	#Settings for: Gauntlet of Guard (cataclysm:gauntlet_of_guard)
+	[weapons."cataclysm:gauntlet_of_guard"]
+		#Enable attribute overrides (true/false)
+		enabled = true
+		#Base attack damage. Set to 0.0 to keep the weapon's original damage.
+		#Range: -10000.0 ~ 10000.0
+		attack_damage = 11.0
+		#Attack speed (higher = faster). Set to 0.0 to keep the weapon's original attack speed.
+		#Range: -100.0 ~ 100.0
+		attack_speed = 1.6
+		#Attack range in blocks. Set to 0.0 to keep default.
+		#Range: -128.0 ~ 128.0
+		attack_range = 0.0
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 3.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 3.0
+		#Knockback resistance while held in main hand (0.0 = keep original, 1.0 = full immunity).
+		#Range: -1.0 ~ 1.0
+		knockback_resistance = 0.15
+		#Attack knockback while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		attack_knockback = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+		#Enable Better Combat overrides for this weapon? (true/false)
+		better_combat_enabled = true
+		#Force two-handed or one-handed grip: "default" (keep datapack value), "true" (two-handed, blocks off-hand), "false" (one-handed, allows shield/dual-wield).
+		two_handed = "default"
+		#Better Combat animation/hitbox preset.
+		#Values: "vanilla", "default", "sword", "claymore", "katana", "rapier", "dagger", "axe", "double_axe",
+		#"heavy_axe", "glaive", "spear", "halberd", "hammer", "mace", "scythe", "sickle", "fist",
+		#"claw", "trident", "twin_blade", "battlestaff", "staff", "wand", "lance", "cutlass",
+		#"soul_knife", "coral_blade", "anchor", "pickaxe", or a custom "namespace:preset" id.
+		weapon_type = "default"
+
+	#Settings for: Gauntlet of Bulwark (cataclysm:gauntlet_of_bulwark)
+	[weapons."cataclysm:gauntlet_of_bulwark"]
+		#Enable attribute overrides (true/false)
+		enabled = true
+		#Base attack damage. Set to 0.0 to keep the weapon's original damage.
+		#Range: -10000.0 ~ 10000.0
+		attack_damage = 11.0
+		#Attack speed (higher = faster). Set to 0.0 to keep the weapon's original attack speed.
+		#Range: -100.0 ~ 100.0
+		attack_speed = 1.6
+		#Attack range in blocks. Set to 0.0 to keep default.
+		#Range: -128.0 ~ 128.0
+		attack_range = 0.0
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 3.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 3.0
+		#Knockback resistance while held in main hand (0.0 = keep original, 1.0 = full immunity).
+		#Range: -1.0 ~ 1.0
+		knockback_resistance = 0.15
+		#Attack knockback while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		attack_knockback = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+		#Enable Better Combat overrides for this weapon? (true/false)
+		better_combat_enabled = true
+		#Force two-handed or one-handed grip: "default" (keep datapack value), "true" (two-handed, blocks off-hand), "false" (one-handed, allows shield/dual-wield).
+		two_handed = "default"
+		#Better Combat animation/hitbox preset.
+		#Values: "vanilla", "default", "sword", "claymore", "katana", "rapier", "dagger", "axe", "double_axe",
+		#"heavy_axe", "glaive", "spear", "halberd", "hammer", "mace", "scythe", "sickle", "fist",
+		#"claw", "trident", "twin_blade", "battlestaff", "staff", "wand", "lance", "cutlass",
+		#"soul_knife", "coral_blade", "anchor", "pickaxe", or a custom "namespace:preset" id.
+		weapon_type = "default"
+
+	#Settings for: Gauntlet of Maelstrom (cataclysm:gauntlet_of_maelstrom)
+	[weapons."cataclysm:gauntlet_of_maelstrom"]
+		#Enable attribute overrides (true/false)
+		enabled = true
+		#Base attack damage. Set to 0.0 to keep the weapon's original damage.
+		#Range: -10000.0 ~ 10000.0
+		attack_damage = 11.0
+		#Attack speed (higher = faster). Set to 0.0 to keep the weapon's original attack speed.
+		#Range: -100.0 ~ 100.0
+		attack_speed = 1.6
+		#Attack range in blocks. Set to 0.0 to keep default.
+		#Range: -128.0 ~ 128.0
+		attack_range = 0.0
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 3.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 3.0
+		#Knockback resistance while held in main hand (0.0 = keep original, 1.0 = full immunity).
+		#Range: -1.0 ~ 1.0
+		knockback_resistance = 0.15
+		#Attack knockback while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		attack_knockback = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+		#Enable Better Combat overrides for this weapon? (true/false)
+		better_combat_enabled = true
+		#Force two-handed or one-handed grip: "default" (keep datapack value), "true" (two-handed, blocks off-hand), "false" (one-handed, allows shield/dual-wield).
+		two_handed = "default"
+		#Better Combat animation/hitbox preset.
+		#Values: "vanilla", "default", "sword", "claymore", "katana", "rapier", "dagger", "axe", "double_axe",
+		#"heavy_axe", "glaive", "spear", "halberd", "hammer", "mace", "scythe", "sickle", "fist",
+		#"claw", "trident", "twin_blade", "battlestaff", "staff", "wand", "lance", "cutlass",
+		#"soul_knife", "coral_blade", "anchor", "pickaxe", or a custom "namespace:preset" id.
+		weapon_type = "default"
+
+	#Settings for: Tidal Claws (cataclysm:tidal_claws)
+	[weapons."cataclysm:tidal_claws"]
+		#Enable attribute overrides (true/false)
+		enabled = true
+		#Base attack damage. Set to 0.0 to keep the weapon's original damage.
+		#Range: -10000.0 ~ 10000.0
+		attack_damage = 8.0
+		#Attack speed (higher = faster). Set to 0.0 to keep the weapon's original attack speed.
+		#Range: -100.0 ~ 100.0
+		attack_speed = 1.6
+		#Attack range in blocks. Set to 0.0 to keep default.
+		#Range: -128.0 ~ 128.0
+		attack_range = 0.0
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 0.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 0.0
+		#Knockback resistance while held in main hand (0.0 = keep original, 1.0 = full immunity).
+		#Range: -1.0 ~ 1.0
+		knockback_resistance = 0.0
+		#Attack knockback while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		attack_knockback = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+		#Enable Better Combat overrides for this weapon? (true/false)
+		better_combat_enabled = true
+		#Force two-handed or one-handed grip: "default" (keep datapack value), "true" (two-handed, blocks off-hand), "false" (one-handed, allows shield/dual-wield).
+		two_handed = "default"
+		#Better Combat animation/hitbox preset.
+		#Values: "vanilla", "default", "sword", "claymore", "katana", "rapier", "dagger", "axe", "double_axe",
+		#"heavy_axe", "glaive", "spear", "halberd", "hammer", "mace", "scythe", "sickle", "fist",
+		#"claw", "trident", "twin_blade", "battlestaff", "staff", "wand", "lance", "cutlass",
+		#"soul_knife", "coral_blade", "anchor", "pickaxe", or a custom "namespace:preset" id.
+		weapon_type = "default"
+
+	#Settings for: Infernal Forge (cataclysm:infernal_forge)
+	[weapons."cataclysm:infernal_forge"]
+		#Enable attribute overrides (true/false)
+		enabled = true
+		#Base attack damage. Set to 0.0 to keep the weapon's original damage.
+		#Range: -10000.0 ~ 10000.0
+		attack_damage = 13.0
+		#Attack speed (higher = faster). Set to 0.0 to keep the weapon's original attack speed.
+		#Range: -100.0 ~ 100.0
+		attack_speed = 1.0
+		#Attack range in blocks. Set to 0.0 to keep default.
+		#Range: -128.0 ~ 128.0
+		attack_range = 0.0
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 0.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 0.0
+		#Knockback resistance while held in main hand (0.0 = keep original, 1.0 = full immunity).
+		#Range: -1.0 ~ 1.0
+		knockback_resistance = 0.0
+		#Attack knockback while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		attack_knockback = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+		#Enable Better Combat overrides for this weapon? (true/false)
+		better_combat_enabled = true
+		#Force two-handed or one-handed grip: "default" (keep datapack value), "true" (two-handed, blocks off-hand), "false" (one-handed, allows shield/dual-wield).
+		two_handed = "default"
+		#Better Combat animation/hitbox preset.
+		#Values: "vanilla", "default", "sword", "claymore", "katana", "rapier", "dagger", "axe", "double_axe",
+		#"heavy_axe", "glaive", "spear", "halberd", "hammer", "mace", "scythe", "sickle", "fist",
+		#"claw", "trident", "twin_blade", "battlestaff", "staff", "wand", "lance", "cutlass",
+		#"soul_knife", "coral_blade", "anchor", "pickaxe", or a custom "namespace:preset" id.
+		weapon_type = "default"
+
+	#Settings for: Void Forge (cataclysm:void_forge)
+	[weapons."cataclysm:void_forge"]
+		#Enable attribute overrides (true/false)
+		enabled = true
+		#Base attack damage. Set to 0.0 to keep the weapon's original damage.
+		#Range: -10000.0 ~ 10000.0
+		attack_damage = 13.0
+		#Attack speed (higher = faster). Set to 0.0 to keep the weapon's original attack speed.
+		#Range: -100.0 ~ 100.0
+		attack_speed = 1.0
+		#Attack range in blocks. Set to 0.0 to keep default.
+		#Range: -128.0 ~ 128.0
+		attack_range = 0.0
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 0.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 0.0
+		#Knockback resistance while held in main hand (0.0 = keep original, 1.0 = full immunity).
+		#Range: -1.0 ~ 1.0
+		knockback_resistance = 0.0
+		#Attack knockback while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		attack_knockback = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+		#Enable Better Combat overrides for this weapon? (true/false)
+		better_combat_enabled = true
+		#Force two-handed or one-handed grip: "default" (keep datapack value), "true" (two-handed, blocks off-hand), "false" (one-handed, allows shield/dual-wield).
+		two_handed = "default"
+		#Better Combat animation/hitbox preset.
+		#Values: "vanilla", "default", "sword", "claymore", "katana", "rapier", "dagger", "axe", "double_axe",
+		#"heavy_axe", "glaive", "spear", "halberd", "hammer", "mace", "scythe", "sickle", "fist",
+		#"claw", "trident", "twin_blade", "battlestaff", "staff", "wand", "lance", "cutlass",
+		#"soul_knife", "coral_blade", "anchor", "pickaxe", or a custom "namespace:preset" id.
+		weapon_type = "default"
+
+	#Settings for: Meat Shredder (cataclysm:meat_shredder)
+	[weapons."cataclysm:meat_shredder"]
+		#Enable attribute overrides (true/false)
+		enabled = true
+		#Base attack damage. Set to 0.0 to keep the weapon's original damage.
+		#Range: -10000.0 ~ 10000.0
+		attack_damage = 8.5
+		#Attack speed (higher = faster). Set to 0.0 to keep the weapon's original attack speed.
+		#Range: -100.0 ~ 100.0
+		attack_speed = 1.4
+		#Attack range in blocks. Set to 0.0 to keep default.
+		#Range: -128.0 ~ 128.0
+		attack_range = 0.0
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 0.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 0.0
+		#Knockback resistance while held in main hand (0.0 = keep original, 1.0 = full immunity).
+		#Range: -1.0 ~ 1.0
+		knockback_resistance = 0.0
+		#Attack knockback while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		attack_knockback = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+		#Enable Better Combat overrides for this weapon? (true/false)
+		better_combat_enabled = true
+		#Force two-handed or one-handed grip: "default" (keep datapack value), "true" (two-handed, blocks off-hand), "false" (one-handed, allows shield/dual-wield).
+		two_handed = "default"
+		#Better Combat animation/hitbox preset.
+		#Values: "vanilla", "default", "sword", "claymore", "katana", "rapier", "dagger", "axe", "double_axe",
+		#"heavy_axe", "glaive", "spear", "halberd", "hammer", "mace", "scythe", "sickle", "fist",
+		#"claw", "trident", "twin_blade", "battlestaff", "staff", "wand", "lance", "cutlass",
+		#"soul_knife", "coral_blade", "anchor", "pickaxe", or a custom "namespace:preset" id.
+		weapon_type = "glaive"
+
+	#Settings for: Wither Assault Shoulder Weapon (cataclysm:wither_assault_shoulder_weapon)
+	[weapons."cataclysm:wither_assault_shoulder_weapon"]
+		#Enable attribute overrides (true/false)
+		enabled = true
+		#Base attack damage. Set to 0.0 to keep the weapon's original damage.
+		#Range: -10000.0 ~ 10000.0
+		attack_damage = 0.0
+		#Attack speed (higher = faster). Set to 0.0 to keep the weapon's original attack speed.
+		#Range: -100.0 ~ 100.0
+		attack_speed = 0.0
+		#Attack range in blocks. Set to 0.0 to keep default.
+		#Range: -128.0 ~ 128.0
+		attack_range = 0.0
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 0.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 0.0
+		#Knockback resistance while held in main hand (0.0 = keep original, 1.0 = full immunity).
+		#Range: -1.0 ~ 1.0
+		knockback_resistance = 0.0
+		#Attack knockback while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		attack_knockback = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+		#Enable Better Combat overrides for this weapon? (true/false)
+		better_combat_enabled = true
+		#Force two-handed or one-handed grip: "default" (keep datapack value), "true" (two-handed, blocks off-hand), "false" (one-handed, allows shield/dual-wield).
+		two_handed = "default"
+		#Better Combat animation/hitbox preset.
+		#Values: "vanilla", "default", "sword", "claymore", "katana", "rapier", "dagger", "axe", "double_axe",
+		#"heavy_axe", "glaive", "spear", "halberd", "hammer", "mace", "scythe", "sickle", "fist",
+		#"claw", "trident", "twin_blade", "battlestaff", "staff", "wand", "lance", "cutlass",
+		#"soul_knife", "coral_blade", "anchor", "pickaxe", or a custom "namespace:preset" id.
+		weapon_type = "default"
+
+	#Settings for: Void Assault Shoulder Weapon (cataclysm:void_assault_shoulder_weapon)
+	[weapons."cataclysm:void_assault_shoulder_weapon"]
+		#Enable attribute overrides (true/false)
+		enabled = true
+		#Base attack damage. Set to 0.0 to keep the weapon's original damage.
+		#Range: -10000.0 ~ 10000.0
+		attack_damage = 0.0
+		#Attack speed (higher = faster). Set to 0.0 to keep the weapon's original attack speed.
+		#Range: -100.0 ~ 100.0
+		attack_speed = 0.0
+		#Attack range in blocks. Set to 0.0 to keep default.
+		#Range: -128.0 ~ 128.0
+		attack_range = 0.0
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 0.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 0.0
+		#Knockback resistance while held in main hand (0.0 = keep original, 1.0 = full immunity).
+		#Range: -1.0 ~ 1.0
+		knockback_resistance = 0.0
+		#Attack knockback while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		attack_knockback = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+		#Enable Better Combat overrides for this weapon? (true/false)
+		better_combat_enabled = true
+		#Force two-handed or one-handed grip: "default" (keep datapack value), "true" (two-handed, blocks off-hand), "false" (one-handed, allows shield/dual-wield).
+		two_handed = "default"
+		#Better Combat animation/hitbox preset.
+		#Values: "vanilla", "default", "sword", "claymore", "katana", "rapier", "dagger", "axe", "double_axe",
+		#"heavy_axe", "glaive", "spear", "halberd", "hammer", "mace", "scythe", "sickle", "fist",
+		#"claw", "trident", "twin_blade", "battlestaff", "staff", "wand", "lance", "cutlass",
+		#"soul_knife", "coral_blade", "anchor", "pickaxe", or a custom "namespace:preset" id.
+		weapon_type = "default"
+
+	#Settings for: Coral Spear (cataclysm:coral_spear)
+	[weapons."cataclysm:coral_spear"]
+		#Enable attribute overrides (true/false)
+		enabled = true
+		#Base attack damage. Set to 0.0 to keep the weapon's original damage.
+		#Range: -10000.0 ~ 10000.0
+		attack_damage = 6.5
+		#Attack speed (higher = faster). Set to 0.0 to keep the weapon's original attack speed.
+		#Range: -100.0 ~ 100.0
+		attack_speed = 1.1
+		#Attack range in blocks. Set to 0.0 to keep default.
+		#Range: -128.0 ~ 128.0
+		attack_range = 0.0
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 0.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 0.0
+		#Knockback resistance while held in main hand (0.0 = keep original, 1.0 = full immunity).
+		#Range: -1.0 ~ 1.0
+		knockback_resistance = 0.0
+		#Attack knockback while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		attack_knockback = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+		#Enable Better Combat overrides for this weapon? (true/false)
+		better_combat_enabled = true
+		#Force two-handed or one-handed grip: "default" (keep datapack value), "true" (two-handed, blocks off-hand), "false" (one-handed, allows shield/dual-wield).
+		two_handed = "default"
+		#Better Combat animation/hitbox preset.
+		#Values: "vanilla", "default", "sword", "claymore", "katana", "rapier", "dagger", "axe", "double_axe",
+		#"heavy_axe", "glaive", "spear", "halberd", "hammer", "mace", "scythe", "sickle", "fist",
+		#"claw", "trident", "twin_blade", "battlestaff", "staff", "wand", "lance", "cutlass",
+		#"soul_knife", "coral_blade", "anchor", "pickaxe", or a custom "namespace:preset" id.
+		weapon_type = "default"
+
+	#Settings for: Coral Bardiche (cataclysm:coral_bardiche)
+	[weapons."cataclysm:coral_bardiche"]
+		#Enable attribute overrides (true/false)
+		enabled = true
+		#Base attack damage. Set to 0.0 to keep the weapon's original damage.
+		#Range: -10000.0 ~ 10000.0
+		attack_damage = 10.0
+		#Attack speed (higher = faster). Set to 0.0 to keep the weapon's original attack speed.
+		#Range: -100.0 ~ 100.0
+		attack_speed = 0.8
+		#Attack range in blocks. Set to 0.0 to keep default.
+		#Range: -128.0 ~ 128.0
+		attack_range = 4.5
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 0.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 0.0
+		#Knockback resistance while held in main hand (0.0 = keep original, 1.0 = full immunity).
+		#Range: -1.0 ~ 1.0
+		knockback_resistance = 0.0
+		#Attack knockback while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		attack_knockback = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+		#Enable Better Combat overrides for this weapon? (true/false)
+		better_combat_enabled = true
+		#Force two-handed or one-handed grip: "default" (keep datapack value), "true" (two-handed, blocks off-hand), "false" (one-handed, allows shield/dual-wield).
+		two_handed = "default"
+		#Better Combat animation/hitbox preset.
+		#Values: "vanilla", "default", "sword", "claymore", "katana", "rapier", "dagger", "axe", "double_axe",
+		#"heavy_axe", "glaive", "spear", "halberd", "hammer", "mace", "scythe", "sickle", "fist",
+		#"claw", "trident", "twin_blade", "battlestaff", "staff", "wand", "lance", "cutlass",
+		#"soul_knife", "coral_blade", "anchor", "pickaxe", or a custom "namespace:preset" id.
+		weapon_type = "default"
+
+	#Settings for: Athame (cataclysm:athame)
+	[weapons."cataclysm:athame"]
+		#Enable attribute overrides (true/false)
+		enabled = true
+		#Base attack damage. Set to 0.0 to keep the weapon's original damage.
+		#Range: -10000.0 ~ 10000.0
+		attack_damage = 5.0
+		#Attack speed (higher = faster). Set to 0.0 to keep the weapon's original attack speed.
+		#Range: -100.0 ~ 100.0
+		attack_speed = 2.2
+		#Attack range in blocks. Set to 0.0 to keep default.
+		#Range: -128.0 ~ 128.0
+		attack_range = 2.0
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 0.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 0.0
+		#Knockback resistance while held in main hand (0.0 = keep original, 1.0 = full immunity).
+		#Range: -1.0 ~ 1.0
+		knockback_resistance = 0.0
+		#Attack knockback while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		attack_knockback = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+		#Enable Better Combat overrides for this weapon? (true/false)
+		better_combat_enabled = true
+		#Force two-handed or one-handed grip: "default" (keep datapack value), "true" (two-handed, blocks off-hand), "false" (one-handed, allows shield/dual-wield).
+		two_handed = "default"
+		#Better Combat animation/hitbox preset.
+		#Values: "vanilla", "default", "sword", "claymore", "katana", "rapier", "dagger", "axe", "double_axe",
+		#"heavy_axe", "glaive", "spear", "halberd", "hammer", "mace", "scythe", "sickle", "fist",
+		#"claw", "trident", "twin_blade", "battlestaff", "staff", "wand", "lance", "cutlass",
+		#"soul_knife", "coral_blade", "anchor", "pickaxe", or a custom "namespace:preset" id.
+		weapon_type = "default"
+
+	#Settings for: Khopesh (cataclysm:khopesh)
+	[weapons."cataclysm:khopesh"]
+		#Enable attribute overrides (true/false)
+		enabled = true
+		#Base attack damage. Set to 0.0 to keep the weapon's original damage.
+		#Range: -10000.0 ~ 10000.0
+		attack_damage = 5.0
+		#Attack speed (higher = faster). Set to 0.0 to keep the weapon's original attack speed.
+		#Range: -100.0 ~ 100.0
+		attack_speed = 1.4
+		#Attack range in blocks. Set to 0.0 to keep default.
+		#Range: -128.0 ~ 128.0
+		attack_range = 0.0
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 0.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 0.0
+		#Knockback resistance while held in main hand (0.0 = keep original, 1.0 = full immunity).
+		#Range: -1.0 ~ 1.0
+		knockback_resistance = 0.0
+		#Attack knockback while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		attack_knockback = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+		#Enable Better Combat overrides for this weapon? (true/false)
+		better_combat_enabled = true
+		#Force two-handed or one-handed grip: "default" (keep datapack value), "true" (two-handed, blocks off-hand), "false" (one-handed, allows shield/dual-wield).
+		two_handed = "default"
+		#Better Combat animation/hitbox preset.
+		#Values: "vanilla", "default", "sword", "claymore", "katana", "rapier", "dagger", "axe", "double_axe",
+		#"heavy_axe", "glaive", "spear", "halberd", "hammer", "mace", "scythe", "sickle", "fist",
+		#"claw", "trident", "twin_blade", "battlestaff", "staff", "wand", "lance", "cutlass",
+		#"soul_knife", "coral_blade", "anchor", "pickaxe", or a custom "namespace:preset" id.
+		weapon_type = "sickle"
+
+	#Settings for: Ancient Spear (cataclysm:ancient_spear)
+	[weapons."cataclysm:ancient_spear"]
+		#Enable attribute overrides (true/false)
+		enabled = true
+		#Base attack damage. Set to 0.0 to keep the weapon's original damage.
+		#Range: -10000.0 ~ 10000.0
+		attack_damage = 9.5
+		#Attack speed (higher = faster). Set to 0.0 to keep the weapon's original attack speed.
+		#Range: -100.0 ~ 100.0
+		attack_speed = 1.4
+		#Attack range in blocks. Set to 0.0 to keep default.
+		#Range: -128.0 ~ 128.0
+		attack_range = 4.5
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 0.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 0.0
+		#Knockback resistance while held in main hand (0.0 = keep original, 1.0 = full immunity).
+		#Range: -1.0 ~ 1.0
+		knockback_resistance = 0.0
+		#Attack knockback while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		attack_knockback = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+		#Enable Better Combat overrides for this weapon? (true/false)
+		better_combat_enabled = true
+		#Force two-handed or one-handed grip: "default" (keep datapack value), "true" (two-handed, blocks off-hand), "false" (one-handed, allows shield/dual-wield).
+		two_handed = "default"
+		#Better Combat animation/hitbox preset.
+		#Values: "vanilla", "default", "sword", "claymore", "katana", "rapier", "dagger", "axe", "double_axe",
+		#"heavy_axe", "glaive", "spear", "halberd", "hammer", "mace", "scythe", "sickle", "fist",
+		#"claw", "trident", "twin_blade", "battlestaff", "staff", "wand", "lance", "cutlass",
+		#"soul_knife", "coral_blade", "anchor", "pickaxe", or a custom "namespace:preset" id.
+		weapon_type = "default"
+
+	#Settings for: Black Steel Sword (cataclysm:black_steel_sword)
+	[weapons."cataclysm:black_steel_sword"]
+		#Enable attribute overrides (true/false)
+		enabled = true
+		#Base attack damage. Set to 0.0 to keep the weapon's original damage.
+		#Range: -10000.0 ~ 10000.0
+		attack_damage = 6.0
+		#Attack speed (higher = faster). Set to 0.0 to keep the weapon's original attack speed.
+		#Range: -100.0 ~ 100.0
+		attack_speed = 1.6
+		#Attack range in blocks. Set to 0.0 to keep default.
+		#Range: -128.0 ~ 128.0
+		attack_range = 0.0
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 0.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 0.0
+		#Knockback resistance while held in main hand (0.0 = keep original, 1.0 = full immunity).
+		#Range: -1.0 ~ 1.0
+		knockback_resistance = 0.0
+		#Attack knockback while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		attack_knockback = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+		#Enable Better Combat overrides for this weapon? (true/false)
+		better_combat_enabled = true
+		#Force two-handed or one-handed grip: "default" (keep datapack value), "true" (two-handed, blocks off-hand), "false" (one-handed, allows shield/dual-wield).
+		two_handed = "default"
+		#Better Combat animation/hitbox preset.
+		#Values: "vanilla", "default", "sword", "claymore", "katana", "rapier", "dagger", "axe", "double_axe",
+		#"heavy_axe", "glaive", "spear", "halberd", "hammer", "mace", "scythe", "sickle", "fist",
+		#"claw", "trident", "twin_blade", "battlestaff", "staff", "wand", "lance", "cutlass",
+		#"soul_knife", "coral_blade", "anchor", "pickaxe", or a custom "namespace:preset" id.
+		weapon_type = "default"
+
+	#Settings for: Black Steel Axe (cataclysm:black_steel_axe)
+	[weapons."cataclysm:black_steel_axe"]
+		#Enable attribute overrides (true/false)
+		enabled = true
+		#Base attack damage. Set to 0.0 to keep the weapon's original damage.
+		#Range: -10000.0 ~ 10000.0
+		attack_damage = 9.0
+		#Attack speed (higher = faster). Set to 0.0 to keep the weapon's original attack speed.
+		#Range: -100.0 ~ 100.0
+		attack_speed = 0.9
+		#Attack range in blocks. Set to 0.0 to keep default.
+		#Range: -128.0 ~ 128.0
+		attack_range = 0.0
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 0.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 0.0
+		#Knockback resistance while held in main hand (0.0 = keep original, 1.0 = full immunity).
+		#Range: -1.0 ~ 1.0
+		knockback_resistance = 0.0
+		#Attack knockback while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		attack_knockback = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+		#Enable Better Combat overrides for this weapon? (true/false)
+		better_combat_enabled = true
+		#Force two-handed or one-handed grip: "default" (keep datapack value), "true" (two-handed, blocks off-hand), "false" (one-handed, allows shield/dual-wield).
+		two_handed = "default"
+		#Better Combat animation/hitbox preset.
+		#Values: "vanilla", "default", "sword", "claymore", "katana", "rapier", "dagger", "axe", "double_axe",
+		#"heavy_axe", "glaive", "spear", "halberd", "hammer", "mace", "scythe", "sickle", "fist",
+		#"claw", "trident", "twin_blade", "battlestaff", "staff", "wand", "lance", "cutlass",
+		#"soul_knife", "coral_blade", "anchor", "pickaxe", or a custom "namespace:preset" id.
+		weapon_type = "default"
+
+	#Settings for: Black Steel Pickaxe (cataclysm:black_steel_pickaxe)
+	[weapons."cataclysm:black_steel_pickaxe"]
+		#Enable attribute overrides (true/false)
+		enabled = true
+		#Base attack damage. Set to 0.0 to keep the weapon's original damage.
+		#Range: -10000.0 ~ 10000.0
+		attack_damage = 4.0
+		#Attack speed (higher = faster). Set to 0.0 to keep the weapon's original attack speed.
+		#Range: -100.0 ~ 100.0
+		attack_speed = 1.2
+		#Attack range in blocks. Set to 0.0 to keep default.
+		#Range: -128.0 ~ 128.0
+		attack_range = 0.0
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 0.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 0.0
+		#Knockback resistance while held in main hand (0.0 = keep original, 1.0 = full immunity).
+		#Range: -1.0 ~ 1.0
+		knockback_resistance = 0.0
+		#Attack knockback while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		attack_knockback = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+		#Enable Better Combat overrides for this weapon? (true/false)
+		better_combat_enabled = true
+		#Force two-handed or one-handed grip: "default" (keep datapack value), "true" (two-handed, blocks off-hand), "false" (one-handed, allows shield/dual-wield).
+		two_handed = "default"
+		#Better Combat animation/hitbox preset.
+		#Values: "vanilla", "default", "sword", "claymore", "katana", "rapier", "dagger", "axe", "double_axe",
+		#"heavy_axe", "glaive", "spear", "halberd", "hammer", "mace", "scythe", "sickle", "fist",
+		#"claw", "trident", "twin_blade", "battlestaff", "staff", "wand", "lance", "cutlass",
+		#"soul_knife", "coral_blade", "anchor", "pickaxe", or a custom "namespace:preset" id.
+		weapon_type = "default"
+
+	#Settings for: Black Steel Shovel (cataclysm:black_steel_shovel)
+	[weapons."cataclysm:black_steel_shovel"]
+		#Enable attribute overrides (true/false)
+		enabled = true
+		#Base attack damage. Set to 0.0 to keep the weapon's original damage.
+		#Range: -10000.0 ~ 10000.0
+		attack_damage = 4.5
+		#Attack speed (higher = faster). Set to 0.0 to keep the weapon's original attack speed.
+		#Range: -100.0 ~ 100.0
+		attack_speed = 1.0
+		#Attack range in blocks. Set to 0.0 to keep default.
+		#Range: -128.0 ~ 128.0
+		attack_range = 0.0
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 0.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 0.0
+		#Knockback resistance while held in main hand (0.0 = keep original, 1.0 = full immunity).
+		#Range: -1.0 ~ 1.0
+		knockback_resistance = 0.0
+		#Attack knockback while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		attack_knockback = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+		#Enable Better Combat overrides for this weapon? (true/false)
+		better_combat_enabled = true
+		#Force two-handed or one-handed grip: "default" (keep datapack value), "true" (two-handed, blocks off-hand), "false" (one-handed, allows shield/dual-wield).
+		two_handed = "default"
+		#Better Combat animation/hitbox preset.
+		#Values: "vanilla", "default", "sword", "claymore", "katana", "rapier", "dagger", "axe", "double_axe",
+		#"heavy_axe", "glaive", "spear", "halberd", "hammer", "mace", "scythe", "sickle", "fist",
+		#"claw", "trident", "twin_blade", "battlestaff", "staff", "wand", "lance", "cutlass",
+		#"soul_knife", "coral_blade", "anchor", "pickaxe", or a custom "namespace:preset" id.
+		weapon_type = "default"
+
+	#Settings for: Black Steel Hoe (cataclysm:black_steel_hoe)
+	[weapons."cataclysm:black_steel_hoe"]
+		#Enable attribute overrides (true/false)
+		enabled = true
+		#Base attack damage. Set to 0.0 to keep the weapon's original damage.
+		#Range: -10000.0 ~ 10000.0
+		attack_damage = 1.0
+		#Attack speed (higher = faster). Set to 0.0 to keep the weapon's original attack speed.
+		#Range: -100.0 ~ 100.0
+		attack_speed = 3.0
+		#Attack range in blocks. Set to 0.0 to keep default.
+		#Range: -128.0 ~ 128.0
+		attack_range = 0.0
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 0.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 0.0
+		#Knockback resistance while held in main hand (0.0 = keep original, 1.0 = full immunity).
+		#Range: -1.0 ~ 1.0
+		knockback_resistance = 0.0
+		#Attack knockback while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		attack_knockback = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+		#Enable Better Combat overrides for this weapon? (true/false)
+		better_combat_enabled = true
+		#Force two-handed or one-handed grip: "default" (keep datapack value), "true" (two-handed, blocks off-hand), "false" (one-handed, allows shield/dual-wield).
+		two_handed = "default"
+		#Better Combat animation/hitbox preset.
+		#Values: "vanilla", "default", "sword", "claymore", "katana", "rapier", "dagger", "axe", "double_axe",
+		#"heavy_axe", "glaive", "spear", "halberd", "hammer", "mace", "scythe", "sickle", "fist",
+		#"claw", "trident", "twin_blade", "battlestaff", "staff", "wand", "lance", "cutlass",
+		#"soul_knife", "coral_blade", "anchor", "pickaxe", or a custom "namespace:preset" id.
+		weapon_type = "default"
+
+	#Settings for: Black Steel Targe (cataclysm:black_steel_targe)
+	[weapons."cataclysm:black_steel_targe"]
+		#Enable attribute overrides (true/false)
+		enabled = true
+		#Base attack damage. Set to 0.0 to keep the weapon's original damage.
+		#Range: -10000.0 ~ 10000.0
+		attack_damage = 0.0
+		#Attack speed (higher = faster). Set to 0.0 to keep the weapon's original attack speed.
+		#Range: -100.0 ~ 100.0
+		attack_speed = 0.0
+		#Attack range in blocks. Set to 0.0 to keep default.
+		#Range: -128.0 ~ 128.0
+		attack_range = 0.0
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 0.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 0.0
+		#Knockback resistance while held in main hand (0.0 = keep original, 1.0 = full immunity).
+		#Range: -1.0 ~ 1.0
+		knockback_resistance = 0.0
+		#Attack knockback while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		attack_knockback = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+		#Enable Better Combat overrides for this weapon? (true/false)
+		better_combat_enabled = true
+		#Force two-handed or one-handed grip: "default" (keep datapack value), "true" (two-handed, blocks off-hand), "false" (one-handed, allows shield/dual-wield).
+		two_handed = "default"
+		#Better Combat animation/hitbox preset.
+		#Values: "vanilla", "default", "sword", "claymore", "katana", "rapier", "dagger", "axe", "double_axe",
+		#"heavy_axe", "glaive", "spear", "halberd", "hammer", "mace", "scythe", "sickle", "fist",
+		#"claw", "trident", "twin_blade", "battlestaff", "staff", "wand", "lance", "cutlass",
+		#"soul_knife", "coral_blade", "anchor", "pickaxe", or a custom "namespace:preset" id.
+		weapon_type = "default"
+
+#Cataclysm Bow Configuration
+#Each Cataclysm bow configures ranged projectile damage and held bonus attributes.
+[bows]
+
+	#Settings for: Cursed Bow (cataclysm:cursed_bow)
+	[bows."cataclysm:cursed_bow"]
+		#Enable attribute and projectile damage overrides for this bow (true/false)
+		enabled = true
+		#Base projectile damage (8.0 for Cursed Bow, 7.5 for Wrath of the Desert). Set to 0.0 to keep Cataclysm's original damage.
+		#Range: -10000.0 ~ 10000.0
+		projectile_damage = 8.0
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 0.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+
+	#Settings for: Wrath of the Desert (cataclysm:wrath_of_the_desert)
+	[bows."cataclysm:wrath_of_the_desert"]
+		#Enable attribute and projectile damage overrides for this bow (true/false)
+		enabled = true
+		#Base projectile damage (8.0 for Cursed Bow, 7.5 for Wrath of the Desert). Set to 0.0 to keep Cataclysm's original damage.
+		#Range: -10000.0 ~ 10000.0
+		projectile_damage = 7.5
+		#Armor while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor = 0.0
+		#Armor toughness while held in main hand (0.0 = keep original).
+		#Range: -1000.0 ~ 1000.0
+		armor_toughness = 0.0
+		#Movement speed multiplier while held in main hand (0.0 = default, -0.1 = 10% slower, 0.1 = 10% faster).
+		#Range: -100.0 ~ 100.0
+		movement_speed_multiplier = 0.0
+
